@@ -1,0 +1,2 @@
+﻿reference_season,f_stat,p_value,df_diff,change_train_adjusted_r2,change_test_mae,change_test_rmse
+2019,72.85335020485137,4.3667760623436904e-86,6.0,0.02757713196745526,-0.6021696393967559,-0.6979184697378944
